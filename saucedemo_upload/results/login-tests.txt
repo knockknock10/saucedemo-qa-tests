@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 tests/login.spec.js:10:1 › standard_user logs in (426ms)
+  ✓  2 tests/login.spec.js:15:1 › locked_out_user is refused (300ms)
+  ✓  3 tests/login.spec.js:21:1 › wrong password is refused (262ms)
+
+  3 passed (1.9s)

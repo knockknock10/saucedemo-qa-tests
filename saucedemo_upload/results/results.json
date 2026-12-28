@@ -1,0 +1,283 @@
+{
+  "browser": "Chromium 161.0.8219.4",
+  "desktop-standard_user": {
+    "checkout": {
+      "first": "Asha",
+      "last": "Kumar",
+      "error": "",
+      "url": "https://www.saucedemo.com/checkout-step-two.html"
+    },
+    "addtocart": {
+      "failed": [],
+      "count": "6"
+    },
+    "remove": {
+      "before": "1",
+      "after": "0"
+    },
+    "sort": {
+      "before": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "after": [
+        "Sauce Labs Onesie",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Test.allTheThings() T-Shirt (Red)",
+        "Sauce Labs Backpack",
+        "Sauce Labs Fleece Jacket"
+      ],
+      "prices": [
+        "$7.99",
+        "$9.99",
+        "$15.99",
+        "$15.99",
+        "$29.99",
+        "$49.99"
+      ]
+    },
+    "details": [
+      {
+        "clicked": "Sauce Labs Backpack",
+        "opened": "Sauce Labs Backpack"
+      },
+      {
+        "clicked": "Sauce Labs Bike Light",
+        "opened": "Sauce Labs Bike Light"
+      },
+      {
+        "clicked": "Sauce Labs Bolt T-Shirt",
+        "opened": "Sauce Labs Bolt T-Shirt"
+      },
+      {
+        "clicked": "Sauce Labs Fleece Jacket",
+        "opened": "Sauce Labs Fleece Jacket"
+      },
+      {
+        "clicked": "Sauce Labs Onesie",
+        "opened": "Sauce Labs Onesie"
+      },
+      {
+        "clicked": "Test.allTheThings() T-Shirt (Red)",
+        "opened": "Test.allTheThings() T-Shirt (Red)"
+      }
+    ]
+  },
+  "desktop-problem_user": {
+    "checkout": {
+      "first": "r",
+      "last": "",
+      "error": "Error: Last Name is required",
+      "url": "https://www.saucedemo.com/checkout-step-one.html"
+    },
+    "addtocart": {
+      "failed": [
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "count": "3"
+    },
+    "remove": {
+      "before": "1",
+      "after": "1"
+    },
+    "sort": {
+      "before": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "after": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "prices": [
+        "$29.99",
+        "$9.99",
+        "$15.99",
+        "$49.99",
+        "$7.99",
+        "$15.99"
+      ]
+    },
+    "details": [
+      {
+        "clicked": "Sauce Labs Backpack",
+        "opened": "Sauce Labs Fleece Jacket"
+      },
+      {
+        "clicked": "Sauce Labs Bike Light",
+        "opened": "Sauce Labs Bolt T-Shirt"
+      },
+      {
+        "clicked": "Sauce Labs Bolt T-Shirt",
+        "opened": "Sauce Labs Onesie"
+      },
+      {
+        "clicked": "Sauce Labs Fleece Jacket",
+        "opened": "ITEM NOT FOUND"
+      },
+      {
+        "clicked": "Sauce Labs Onesie",
+        "opened": "Test.allTheThings() T-Shirt (Red)"
+      },
+      {
+        "clicked": "Test.allTheThings() T-Shirt (Red)",
+        "opened": "Sauce Labs Backpack"
+      }
+    ]
+  },
+  "phone-standard_user": {
+    "checkout": {
+      "first": "Asha",
+      "last": "Kumar",
+      "error": "",
+      "url": "https://www.saucedemo.com/checkout-step-two.html"
+    },
+    "addtocart": {
+      "failed": [],
+      "count": "6"
+    },
+    "remove": {
+      "before": "1",
+      "after": "0"
+    },
+    "sort": {
+      "before": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "after": [
+        "Sauce Labs Onesie",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Test.allTheThings() T-Shirt (Red)",
+        "Sauce Labs Backpack",
+        "Sauce Labs Fleece Jacket"
+      ],
+      "prices": [
+        "$7.99",
+        "$9.99",
+        "$15.99",
+        "$15.99",
+        "$29.99",
+        "$49.99"
+      ]
+    },
+    "details": [
+      {
+        "clicked": "Sauce Labs Backpack",
+        "opened": "Sauce Labs Backpack"
+      },
+      {
+        "clicked": "Sauce Labs Bike Light",
+        "opened": "Sauce Labs Bike Light"
+      },
+      {
+        "clicked": "Sauce Labs Bolt T-Shirt",
+        "opened": "Sauce Labs Bolt T-Shirt"
+      },
+      {
+        "clicked": "Sauce Labs Fleece Jacket",
+        "opened": "Sauce Labs Fleece Jacket"
+      },
+      {
+        "clicked": "Sauce Labs Onesie",
+        "opened": "Sauce Labs Onesie"
+      },
+      {
+        "clicked": "Test.allTheThings() T-Shirt (Red)",
+        "opened": "Test.allTheThings() T-Shirt (Red)"
+      }
+    ]
+  },
+  "phone-problem_user": {
+    "checkout": {
+      "first": "r",
+      "last": "",
+      "error": "Error: Last Name is required",
+      "url": "https://www.saucedemo.com/checkout-step-one.html"
+    },
+    "addtocart": {
+      "failed": [
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "count": "3"
+    },
+    "remove": {
+      "before": "1",
+      "after": "1"
+    },
+    "sort": {
+      "before": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "after": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "prices": [
+        "$29.99",
+        "$9.99",
+        "$15.99",
+        "$49.99",
+        "$7.99",
+        "$15.99"
+      ]
+    },
+    "details": [
+      {
+        "clicked": "Sauce Labs Backpack",
+        "opened": "Sauce Labs Fleece Jacket"
+      },
+      {
+        "clicked": "Sauce Labs Bike Light",
+        "opened": "Sauce Labs Bolt T-Shirt"
+      },
+      {
+        "clicked": "Sauce Labs Bolt T-Shirt",
+        "opened": "Sauce Labs Onesie"
+      },
+      {
+        "clicked": "Sauce Labs Fleece Jacket",
+        "opened": "ITEM NOT FOUND"
+      },
+      {
+        "clicked": "Sauce Labs Onesie",
+        "opened": "Test.allTheThings() T-Shirt (Red)"
+      },
+      {
+        "clicked": "Test.allTheThings() T-Shirt (Red)",
+        "opened": "Sauce Labs Backpack"
+      }
+    ]
+  }
+}
