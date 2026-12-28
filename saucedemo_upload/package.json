@@ -1,0 +1,6 @@
+{
+  "name": "saucedemo-login-tests",
+  "version": "1.0.0",
+  "scripts": { "test": "playwright test", "check-bugs": "node checks/bugs.js" },
+  "devDependencies": { "@playwright/test": "^1.45.0" }
+}
