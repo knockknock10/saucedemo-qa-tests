@@ -2,13 +2,15 @@ name: tests
 on:
   push:
     branches: [main]
-    paths-ignore: ['results/**']
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: saucedemo_upload
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
